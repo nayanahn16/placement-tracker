@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Placement Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎯 Placement Preparation Tracker</h1>
+
+        <h3>📅 Today's Goal</h3>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Add task...">
+            <select id="category">
+                <option value="DSA">DSA</option>
+                <option value="Aptitude">Aptitude</option>
+                <option value="Core">Core Subjects</option>
+            </select>
+            <button onclick="addTask()">Add</button>
+        </div>
+        <h3>Dashboard</h3>
+
+        <p>Total Tasks: <span id="total">0</span></p>
+        <p>Completed: <span id="completed">0</span></p>
+        <p>Pending: <span id="pending">0</span></p>
+        <p>Progress: <span id="progress">0/0</span></p>
+
+        <ul id="taskList"></ul>
+
+        <div class="progress-bar">
+        <div id="progressFill"></div>
+        </div>
+        <p>🔥 Streak: <span id="streak">0</span> Days</p>
+        <p>📅 Today Done: <span id="today">0</span></p>
+
+        <h3>📚 Topic Tracker</h3>
+        <div class="topics">
+            <p>DSA:</p>
+            <label><input type="checkbox"> Arrays</label>
+            <label><input type="checkbox"> Strings</label>
+            <label><input type="checkbox"> Trees</label>
+
+            <p>Aptitude:</p>
+            <label><input type="checkbox"> Time & Work</label>
+            <label><input type="checkbox"> Probability</label>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
